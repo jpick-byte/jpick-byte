@@ -4,9 +4,12 @@
 
 I’ve led customer success, support and operations teams. I also build the tools they use. When a customer asks twice for the same update, I want to know what we promised, where the handoff broke down and who owns the reply.
 
-[Portfolio](https://portfolio.jenniferpick.com/) · [Case studies](https://portfolio.jenniferpick.com/case-studies) · [AI workflows](https://portfolio.jenniferpick.com/automation) · [Design studio](https://portfolio.jenniferpick.com/web-design)
+[Portfolio](https://portfolio.jenniferpick.com/) · [Results](https://portfolio.jenniferpick.com/case-studies) · [AI workflows](https://portfolio.jenniferpick.com/automation) · [Design](https://portfolio.jenniferpick.com/web-design)
 
-[![Customer time to value fell from over nine months to eight weeks. Support onboarding fell from nine to twelve months to about four weeks, including shadowing. Read both case studies.](./onboarding-results.svg)](https://portfolio.jenniferpick.com/case-studies)
+<a href="https://portfolio.jenniferpick.com/case-studies"><picture>
+  <source media="(max-width: 960px)" srcset="./onboarding-compact.svg">
+  <img src="./onboarding-results.svg" alt="Customer time to value fell from over nine months to eight weeks. Support onboarding fell from nine to twelve months to about four weeks, including shadowing. Read both case studies.">
+</picture></a>
 
 ## Three Decisions You Can Test
 
