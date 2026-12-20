@@ -6,10 +6,10 @@ I’ve led customer success, support and operations teams. I also build the tool
 
 [Portfolio](https://portfolio.jenniferpick.com/) · [Results](https://portfolio.jenniferpick.com/case-studies) · [AI workflows](https://portfolio.jenniferpick.com/automation) · [Design](https://portfolio.jenniferpick.com/web-design)
 
-<a href="https://portfolio.jenniferpick.com/case-studies"><picture>
-  <source media="(max-width: 960px)" srcset="./onboarding-compact.svg">
-  <img src="./onboarding-results.svg" alt="Customer time to value fell from over nine months to eight weeks. Support onboarding fell from nine to twelve months to about four weeks, including shadowing. Read both case studies.">
-</picture></a>
+<p align="center">
+  <a href="https://portfolio.jenniferpick.com/case-studies"><img width="408" src="./onboarding-results.svg" alt="Customer time to value fell from over nine months to eight weeks."></a>
+  <a href="https://portfolio.jenniferpick.com/case-studies"><img width="408" src="./onboarding-compact.svg" alt="Support onboarding went from nine to twelve months to about four weeks, including shadowing."></a>
+</p>
 
 ## Three Decisions You Can Test
 
