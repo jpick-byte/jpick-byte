@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="226" viewBox="0 0 1000 226" role="img" aria-labelledby="title desc">
+  <title id="title">Two onboarding results</title>
+  <desc id="desc">Customer time to value improved from more than nine months to eight weeks. New support specialists completed training and shadowing in about four weeks, down from nine to twelve months.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0.75">
+      <stop stop-color="#081e30"/>
+      <stop offset=".54" stop-color="#102139"/>
+      <stop offset="1" stop-color="#321a43"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="226" fill="url(#background)"/>
+  <path d="M0 0H500V5H0Z" fill="#56d7c8"/>
+  <path d="M500 0H1000V5H500Z" fill="#caa2f7"/>
+  <path d="M500 32V197" stroke="#485172" stroke-width="1.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+    <g font-size="25" font-weight="bold">
+      <text x="35" y="56" fill="#8befdf">Customer time to value</text>
+      <text x="535" y="56" fill="#e3caff">Support team onboarding</text>
+    </g>
+    <g font-size="61" font-family="Georgia, 'Times New Roman', serif">
+      <text x="33" y="129">8 weeks</text>
+      <text x="533" y="129">About 4 weeks</text>
+    </g>
+    <g fill="#d7dfed" font-size="25">
+      <text x="35" y="182">Down from over 9 months</text>
+      <text x="535" y="182">Down from 9–12 months</text>
+    </g>
+  </g>
+</svg>
